@@ -39,6 +39,17 @@ Board: `esp32-c3-devkitm-1` (C3 SuperMini / DevKit). Sensor: Capacitive Soil Moi
 
 **Average ≈ 0.9–1.2 mA** → ~**3–6 weeks** on 1000 mAh. Sleep dominates; failed uploads (retry every 10 min) cut life toward ~2 weeks. SoftAP portal holds ~80 mA while open.
 
+## BOM
+
+| Part                        |  Approx. ₩ |
+| --------------------------- | ---------: |
+| TP4056 + DC‑DC 5 V          |      4,300 |
+| Battery 1000 mAh            |      4,330 |
+| ESP32‑C3                    |      2,400 |
+| Capacitive soil moisture    |        800 |
+| Voltage indicator (4-level) |        780 |
+| **Total**                   | **12,610** |
+
 ## Setup
 
 Create gitignored `include/config.h` with:
