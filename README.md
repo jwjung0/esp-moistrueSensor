@@ -20,6 +20,14 @@ Board: `esp32-c3-devkitm-1` (C3 SuperMini / DevKit). Sensor: Capacitive Soil Moi
 
 - **Battery**: 1000 mAh Li-ion/LiPo
 - **Charge / boost**: TP4056 (USB 5 V in) → cell → DC‑DC boost to **5 V** → board `5V` pin
+- **Voltage indicator**: 4-level LED indicator (red, yellow, 2 greens) on TP4056 **OUT +/-** to monitor Li cell voltage
+
+| LEDs lit   | Approx. charge | Cell voltage |
+| ---------- | -------------- | ------------ |
+| 1 (red)    | ~25%           | 3.4–3.55 V   |
+| 2 (yellow) | ~50%           | 3.55–3.7 V   |
+| 3 (green)  | ~75%           | 3.7–3.87 V   |
+| 4 (green)  | 100%           | 3.87–4.2 V   |
 
 ### Estimated current (default 10 min / 60 min)
 
