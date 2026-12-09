@@ -18,8 +18,9 @@ Board: `esp32-c3-devkitm-1` (C3 SuperMini / DevKit). Sensor: Capacitive Soil Moi
 
 ## Power
 
-- **Battery**: 1000 mAh Li-ion/LiPo
-- **Charge / boost**: TP4056 (USB 5 V in) → cell → DC‑DC boost to **5 V** → board `5V` pin
+- **Battery**: 1000 mAh Li-ion/LiPo (~**3.7 V** nominal)
+- **Charge**: TP4056 (USB 5 V in) → cell **B +/-**
+- **Board supply**: cell **B +/-** → ESP32‑C3 `5V` / VIN (no DC‑DC boost; main input is **~3.7 V**, not 5 V)
 - **Voltage indicator**: 4-level LED indicator (red, yellow, 2 greens) on TP4056 **OUT +/-** to monitor Li cell voltage
 
 | LEDs lit   | Approx. charge | Cell voltage |
@@ -31,24 +32,24 @@ Board: `esp32-c3-devkitm-1` (C3 SuperMini / DevKit). Sensor: Capacitive Soil Moi
 
 ### Estimated current (default 10 min / 60 min)
 
-| State                     | Current                       | Duty        |
-| ------------------------- | ----------------------------- | ----------- |
-| Deep sleep (board @ 5 V)  | ~0.7 mA                       | ~99.6%      |
-| Sample (sensor on ~0.4 s) | ~20–25 mA                     | 6×/h        |
-| Wi‑Fi ingest              | ~80 mA avg (TX peaks ~300 mA) | ~5–10 s / h |
+| State                       | Current                       | Duty        |
+| --------------------------- | ----------------------------- | ----------- |
+| Deep sleep (board @ ~3.7 V) | ~0.7 mA                       | ~99.6%      |
+| Sample (sensor on ~0.4 s)   | ~20–25 mA                     | 6×/h        |
+| Wi‑Fi ingest                | ~80 mA avg (TX peaks ~300 mA) | ~5–10 s / h |
 
 **Average ≈ 0.9–1.2 mA** → ~**3–6 weeks** on 1000 mAh. Sleep dominates; failed uploads (retry every 10 min) cut life toward ~2 weeks. SoftAP portal holds ~80 mA while open.
 
 ## BOM
 
-| Part                        |  Approx. ₩ |
-| --------------------------- | ---------: |
-| TP4056 + DC‑DC 5 V          |      4,300 |
-| Battery 1000 mAh            |      4,330 |
-| ESP32‑C3                    |      2,400 |
-| Capacitive soil moisture    |        800 |
-| Voltage indicator (4-level) |        780 |
-| **Total**                   | **12,610** |
+| Part                        | Approx. ₩ |
+| --------------------------- | --------: |
+| TP4056                      |       400 |
+| Battery 1000 mAh            |     4,330 |
+| ESP32‑C3                    |     2,400 |
+| Capacitive soil moisture    |       800 |
+| Voltage indicator (4-level) |       780 |
+| **Total**                   | **8,710** |
 
 ## Setup
 
