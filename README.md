@@ -42,14 +42,15 @@ Board: `esp32-c3-devkitm-1` (C3 SuperMini / DevKit). Sensor: Capacitive Soil Moi
 
 ## BOM
 
-| Part                        | Approx. ₩ |
-| --------------------------- | --------: |
-| TP4056                      |       400 |
-| Battery 1000 mAh            |     4,330 |
-| ESP32‑C3                    |     2,400 |
-| Capacitive soil moisture    |       800 |
-| Voltage indicator (4-level) |       780 |
-| **Total**                   | **8,710** |
+| Part                        |  Approx. ₩ |
+| --------------------------- | ---------: |
+| TP4056                      |        400 |
+| Battery 1000 mAh            |      4,330 |
+| ESP32‑C3                    |      2,400 |
+| Capacitive soil moisture    |        800 |
+| Voltage indicator (4-level) |        780 |
+| 1:36 Volkswagen             |      3,394 |
+| **Total**                   | **12,104** |
 
 ## Setup
 
